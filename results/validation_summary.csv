@@ -1,0 +1,5 @@
+metric,value
+validation_accuracy_percent,96.43
+train_total,49999
+train_male_attribute,20945
+train_not_male_attribute,29054

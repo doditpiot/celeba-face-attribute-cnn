@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data and models
+data/
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Local files
+.env
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
